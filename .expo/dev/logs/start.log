@@ -843,3 +843,306 @@
 {"_e":"devserver:start","_t":1792463233131,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
 {"_e":"metro:config","_t":1792463233511,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
 {"_e":"expo:dev-tools-plugin:load","_t":1792463233831,"plugins":[]}
+{"_e":"root:init","_t":1792466967383,"format":"v0-jsonl","version":"57.0.31"}
+{"_e":"env:mode","_t":1792466967384,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1792466967386,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1792466967718,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1792466968049,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1792466968289,"plugins":[]}
+{"_e":"metro:instantiate","_t":1792466970851,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1792466988472,"id":"1","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1792466988472,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1792466988477,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1792466988577,"id":"1","progress":0.030245746691871453,"total":115,"current":20}
+{"_e":"metro:bundling:progress","_t":1792466988677,"id":"1","progress":0.13056987500882705,"total":238,"current":86}
+{"_e":"metro:bundling:progress","_t":1792466988777,"id":"1","progress":0.2197265625,"total":288,"current":135}
+{"_e":"metro:bundling:progress","_t":1792466988877,"id":"1","progress":0.3305543649523993,"total":407,"current":234}
+{"_e":"metro:bundling:progress","_t":1792466988977,"id":"1","progress":0.4288965782391388,"total":510,"current":334}
+{"_e":"metro:bundling:progress","_t":1792466989077,"id":"1","progress":0.5667487035475949,"total":619,"current":466}
+{"_e":"metro:bundling:progress","_t":1792466989191,"id":"1","progress":0.7847938028118209,"total":666,"current":590}
+{"_e":"metro:bundling:progress","_t":1792466989291,"id":"1","progress":0.8565321030372934,"total":765,"current":708}
+{"_e":"metro:bundling:progress","_t":1792466989392,"id":"1","progress":0.9836164269311972,"total":851,"current":844}
+{"_e":"metro:bundling:done","_t":1792466989494,"id":"1","total":851,"ms":1022.6219}
+{"_e":"metro:client_log","_t":1792466989759,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1792466989759,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1792467628433,"id":"m","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1792467628433,"id":"m","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1792467628493,"id":"m","total":1,"ms":60.5047}
+{"_e":"metro:client_log","_t":1792467628833,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1792467628833,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1792467628834,"level":"warn","data":["Route \"./_layout.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1792467628873,"level":"warn","data":["Route \"./_layout.tsx\" is missing the required default export. Ensure a React component is exported as default."]}
+{"_e":"metro:client_log","_t":1792467628932,"level":"warn","data":["An error occurred in the <WrappedScreenComponent> component.\n\nConsider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.\n"]}
+{"_e":"metro:client_log","_t":1792467629609,"level":"error","data":["[Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.\n\nCheck the render method of `WrappedScreenComponent`.]","\n\n\u001b[1mCode: react-dom-client.development.js\u001b[22m\n\u001b[0m \u001b[90m 5019 |\u001b[39m                 \u001b[32m\"\\n\\nCheck the render method of `\"\u001b[39m \u001b[33m+\u001b[39m fiberTag \u001b[33m+\u001b[39m \u001b[32m\"`.\"\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 5020 |\u001b[39m             fiberTag \u001b[33m=\u001b[39m \u001b[35m29\u001b[39m\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 5021 |\u001b[39m             pendingProps \u001b[33m=\u001b[39m \u001b[33mError\u001b[39m(\n \u001b[90m      |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 5022 |\u001b[39m               \u001b[32m\"Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: \"\u001b[39m \u001b[33m+\u001b[39m\n \u001b[90m 5023 |\u001b[39m                 (pendingProps \u001b[33m+\u001b[39m \u001b[32m\".\"\u001b[39m \u001b[33m+\u001b[39m resolvedType)\n \u001b[90m 5024 |\u001b[39m             )\u001b[33m;\u001b[39m\u001b[0m\n\u001b[1mCall Stack\u001b[22m\n\u001b[2m\u001b[90m  createFiberFromTypeAndProps (node_modules\\react-dom\\cjs\\react-dom-client.development.js:5021:28)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  createFiberFromElement (node_modules\\react-dom\\cjs\\react-dom-client.development.js:5035:14)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  reconcileChildFibersImpl (node_modules\\react-dom\\cjs\\react-dom-client.development.js:6920:31)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  <anonymous> (node_modules\\react-dom\\cjs\\react-dom-client.development.js:7098:33)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  reconcileChildren (node_modules\\react-dom\\cjs\\react-dom-client.development.js:9701:13)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  updateFunctionComponent (node_modules\\react-dom\\cjs\\react-dom-client.development.js:10182:7)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  beginWork (node_modules\\react-dom\\cjs\\react-dom-client.development.js:11778:18)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  runWithFiberInDEV (node_modules\\react-dom\\cjs\\react-dom-client.development.js:871:30)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  performUnitOfWork (node_modules\\react-dom\\cjs\\react-dom-client.development.js:17641:22)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  workLoopSync (node_modules\\react-dom\\cjs\\react-dom-client.development.js:17469:41)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  renderRootSync (node_modules\\react-dom\\cjs\\react-dom-client.development.js:17450:11)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  performWorkOnRoot (node_modules\\react-dom\\cjs\\react-dom-client.development.js:16583:35)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  performWorkOnRootViaSchedulerTask (node_modules\\react-dom\\cjs\\react-dom-client.development.js:18957:7)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  performWorkUntilDeadline (node_modules\\scheduler\\cjs\\scheduler.development.js:45:48)\u001b[39m\u001b[22m","\n\n\u001b[1mCode: useScreens.js\u001b[22m\n\u001b[0m \u001b[90m 223 |\u001b[39m     \u001b[36mconst\u001b[39m \u001b[33mWrappedScreenComponent\u001b[39m \u001b[33m=\u001b[39m (props) \u001b[33m=>\u001b[39m {\n \u001b[90m 224 |\u001b[39m         (\u001b[35m0\u001b[39m\u001b[33m,\u001b[39m utils_1\u001b[33m.\u001b[39museColorSchemeChangesIfNeeded)()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 225 |\u001b[39m         \u001b[36mreturn\u001b[39m (\u001b[35m0\u001b[39m\u001b[33m,\u001b[39m jsx_runtime_1\u001b[33m.\u001b[39mjsx)(\u001b[33mScreenComponent\u001b[39m\u001b[33m,\u001b[39m { \u001b[33m...\u001b[39mprops })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 226 |\u001b[39m     }\u001b[33m;\u001b[39m\n \u001b[90m 227 |\u001b[39m     \u001b[36mfunction\u001b[39m \u001b[33mBaseRoute\u001b[39m({ \n \u001b[90m 228 |\u001b[39m     \u001b[90m// Remove these React Navigation props to\u001b[39m\u001b[0m\n\u001b[1mCall Stack\u001b[22m\n\u001b[2m\u001b[90m  WrappedScreenComponent (node_modules\\expo-router\\build\\useScreens.js:225:37)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  BaseRoute (node_modules\\expo-router\\build\\useScreens.js:273:55)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  SceneView (node_modules\\expo-router\\build\\react-navigation\\core\\SceneView.js:134:572)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  render (node_modules\\expo-router\\build\\react-navigation\\core\\useDescriptors.js:128:45)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  routes.reduce$argument_0 (node_modules\\expo-router\\build\\react-navigation\\core\\useDescriptors.js:144:25)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  Array.reduce (<anonymous>)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  useDescriptors (node_modules\\expo-router\\build\\react-navigation\\core\\useDescriptors.js:141:32)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  useNavigationBuilder (node_modules\\expo-router\\build\\react-navigation\\core\\useNavigationBuilder.js:630:74)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  Content (node_modules\\expo-router\\build\\ExpoRoot.js:145:88)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  ContextNavigator (node_modules\\expo-router\\build\\ExpoRoot.js:135:566)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  ExpoRoot (node_modules\\expo-router\\build\\ExpoRoot.js:85:33)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  App (node_modules\\expo-router\\build\\qualified-entry.js:20:91)\u001b[39m\u001b[22m\n\u001b[2m\u001b[90m  WithDevTools (node_modules\\expo\\src\\launch\\withDevTools.web.tsx:11:9)\u001b[39m\u001b[22m"]}
+{"_e":"metro:bundling:failed","_t":1792467847668,"id":null,"message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\detail.tsx: Unexpected token (158:0)\n\n  156 |     alignItems: 'center',\n  157 |   },\n> 158 |\n      | ^","importStack":null,"filename":"app\\detail.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1792467847673,"level":"error","data":["[TransformError: SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\detail.tsx: Unexpected token (158:0)\n\n  156 |     alignItems: 'center',\n  157 |   },\n> 158 |\n      | ^]"]}
+{"_e":"metro:bundling:failed","_t":1792467863964,"id":null,"message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\detail.tsx: Unexpected token (151:4)\n\n  149 |     backgroundColor: '#F1F5F9',\n  150 |     marginVertical: 14,\n> 151 |   },\n      |     ^","importStack":null,"filename":"app\\detail.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1792467863965,"level":"error","data":["[TransformError: SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\detail.tsx: Unexpected token (151:4)\n\n  149 |     backgroundColor: '#F1F5F9',\n  150 |     marginVertical: 14,\n> 151 |   },\n      |     ^]"]}
+{"_e":"metro:bundling:started","_t":1792467864794,"id":"15","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1792467864794,"id":"15","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1792467864795,"id":"15","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:failed","_t":1792467864806,"id":"15","message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\detail.tsx: Unexpected token (151:4)\n\n  149 |     backgroundColor: '#F1F5F9',\n  150 |     marginVertical: 14,\n> 151 |   },\n      |     ^","importStack":null,"filename":"app\\detail.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:started","_t":1792467867834,"id":"17","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1792467867834,"id":"17","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1792467867835,"id":"17","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:failed","_t":1792467867845,"id":"17","message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\detail.tsx: Unexpected token (151:4)\n\n  149 |     backgroundColor: '#F1F5F9',\n  150 |     marginVertical: 14,\n> 151 |   },\n      |     ^","importStack":null,"filename":"app\\detail.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:started","_t":1792467874780,"id":"19","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1792467874780,"id":"19","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1792467874781,"id":"19","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1792467874834,"id":"19","total":1,"ms":54.0582}
+{"_e":"metro:client_log","_t":1792467875056,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1792467875056,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1792467891426,"id":"1c","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:started","_t":1792468133342,"id":"1w","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:failed","_t":1792468223902,"id":"17","message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token (61:10)\n\n  59 |             onPress={() =>\n  60 |\n> 61 |           >\n     |           ^\n  62 |             <JobCard job={job} />\n  63 |           </TouchableOpacity>\n  64 |         ))","importStack":null,"filename":"app\\index.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1792468223905,"level":"error","data":["[TransformError: SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token (61:10)\n\n  59 |             onPress={() =>\n  60 |\n> 61 |           >\n     |           ^\n  62 |             <JobCard job={job} />\n  63 |           </TouchableOpacity>\n  64 |         ))]"]}
+{"_e":"metro:bundling:failed","_t":1792468246576,"id":"17","message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token, expected \"}\" (69:6)\n\n  67 |           </Text>\n  68 |         </View>\n> 69 |       )}\n     |       ^\n  70 |\n  71 |       {/* Footer */}\n  72 |       <Text style={styles.footerText}>© 2026 PekerjaKu</Text>","importStack":null,"filename":"app\\index.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1792468246579,"level":"error","data":["[TransformError: SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token, expected \"}\" (69:6)\n\n  67 |           </Text>\n  68 |         </View>\n> 69 |       )}\n     |       ^\n  70 |\n  71 |       {/* Footer */}\n  72 |       <Text style={styles.footerText}>© 2026 PekerjaKu</Text>]"]}
+{"_e":"metro:bundling:started","_t":1792468249172,"id":"20","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1792468249172,"id":"20","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1792468249175,"id":"20","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:failed","_t":1792468249191,"id":"20","message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token, expected \"}\" (69:6)\n\n  67 |           </Text>\n  68 |         </View>\n> 69 |       )}\n     |       ^\n  70 |\n  71 |       {/* Footer */}\n  72 |       <Text style={styles.footerText}>© 2026 PekerjaKu</Text>","importStack":null,"filename":"app\\index.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:started","_t":1792468253797,"id":"23","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1792468253797,"id":"23","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1792468253798,"id":"23","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:failed","_t":1792468253809,"id":"23","message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token, expected \"}\" (69:6)\n\n  67 |           </Text>\n  68 |         </View>\n> 69 |       )}\n     |       ^\n  70 |\n  71 |       {/* Footer */}\n  72 |       <Text style={styles.footerText}>© 2026 PekerjaKu</Text>","importStack":null,"filename":"app\\index.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:started","_t":1792468268986,"id":"25","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1792468268986,"id":"25","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1792468268987,"id":"25","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1792468269039,"id":"25","total":1,"ms":53.19}
+{"_e":"metro:client_log","_t":1792468269304,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1792468269304,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:failed","_t":1792468287194,"id":"23","message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token (73:8)\n\n  71 |             }\n  72 |\n> 73 |         ))\n     |         ^\n  74 |       ) : (\n  75 |         <View style={styles.emptyContainer}>\n  76 |           <Text style={styles.emptyTitle}>Belum Ada Pekerjaan</Text>","importStack":null,"filename":"app\\index.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1792468287196,"level":"error","data":["[TransformError: SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token (73:8)\n\n  71 |             }\n  72 |\n> 73 |         ))\n     |         ^\n  74 |       ) : (\n  75 |         <View style={styles.emptyContainer}>\n  76 |           <Text style={styles.emptyTitle}>Belum Ada Pekerjaan</Text>]"]}
+{"_e":"metro:bundling:failed","_t":1792468288854,"id":"23","message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token (72:8)\n\n  70 |               })\n  71 |             }\n> 72 |         ))\n     |         ^\n  73 |       ) : (\n  74 |         <View style={styles.emptyContainer}>\n  75 |           <Text style={styles.emptyTitle}>Belum Ada Pekerjaan</Text>","importStack":null,"filename":"app\\index.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1792468288857,"level":"error","data":["[TransformError: SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token (72:8)\n\n  70 |               })\n  71 |             }\n> 72 |         ))\n     |         ^\n  73 |       ) : (\n  74 |         <View style={styles.emptyContainer}>\n  75 |           <Text style={styles.emptyTitle}>Belum Ada Pekerjaan</Text>]"]}
+{"_e":"metro:bundling:failed","_t":1792468292067,"id":"23","message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token (72:8)\n\n  70 |               })\n  71 |             }\n> 72 |         )\n     |         ^\n  73 |       ) : (\n  74 |         <View style={styles.emptyContainer}>\n  75 |           <Text style={styles.emptyTitle}>Belum Ada Pekerjaan</Text>","importStack":null,"filename":"app\\index.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1792468292069,"level":"error","data":["[TransformError: SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token (72:8)\n\n  70 |               })\n  71 |             }\n> 72 |         )\n     |         ^\n  73 |       ) : (\n  74 |         <View style={styles.emptyContainer}>\n  75 |           <Text style={styles.emptyTitle}>Belum Ada Pekerjaan</Text>]"]}
+{"_e":"metro:bundling:failed","_t":1792468315066,"id":"23","message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token, expected \"}\" (72:12)\n\n  70 |               })\n  71 |\n> 72 |             {searchQuery\n     |             ^\n  73 |               ? 'Tidak ada pekerjaan yang sesuai dengan pencarianmu.'\n  74 |               : 'Saat ini belum tersedia pekerjaan untuk ditampilkan.'}\n  75 |           </Text>","importStack":null,"filename":"app\\index.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1792468315069,"level":"error","data":["[TransformError: SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token, expected \"}\" (72:12)\n\n  70 |               })\n  71 |\n> 72 |             {searchQuery\n     |             ^\n  73 |               ? 'Tidak ada pekerjaan yang sesuai dengan pencarianmu.'\n  74 |               : 'Saat ini belum tersedia pekerjaan untuk ditampilkan.'}\n  75 |           </Text>]"]}
+{"_e":"metro:bundling:started","_t":1792468315626,"id":"2d","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1792468315626,"id":"2d","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1792468315627,"id":"2d","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:failed","_t":1792468315638,"id":"2d","message":"SyntaxError: D:\\Pemrograman Mobile\\Mobile\\PekerjaKU\\app\\index.tsx: Unexpected token, expected \"}\" (72:12)\n\n  70 |               })\n  71 |\n> 72 |             {searchQuery\n     |             ^\n  73 |               ? 'Tidak ada pekerjaan yang sesuai dengan pencarianmu.'\n  74 |               : 'Saat ini belum tersedia pekerjaan untuk ditampilkan.'}\n  75 |           </Text>","importStack":null,"filename":"app\\index.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:started","_t":1792468323329,"id":"2f","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1792468323329,"id":"2f","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1792468323331,"id":"2f","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1792468323393,"id":"2f","total":1,"ms":64.2516}
+{"_e":"metro:client_log","_t":1792468323605,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1792468323607,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"root:init","_t":1794184919619,"format":"v0-jsonl","version":"57.0.31"}
+{"_e":"env:mode","_t":1794184919620,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1794184919623,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1794184921030,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1794184922701,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1794184924397,"plugins":[]}
+{"_e":"metro:instantiate","_t":1794184927908,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1794184943288,"id":"1","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1794184943288,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794184943291,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794184945173,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1794184945285,"id":"1","progress":0.010000000000000002,"total":2,"current":1}
+{"_e":"metro:bundling:progress","_t":1794184945287,"id":"1","progress":0.04000000000000001,"total":2,"current":2}
+{"_e":"metro:bundling:progress","_t":1794184945395,"id":"1","progress":0.16000000000000003,"total":10,"current":4}
+{"_e":"metro:bundling:progress","_t":1794184946064,"id":"1","progress":0.25,"total":10,"current":5}
+{"_e":"metro:bundling:progress","_t":1794184946167,"id":"1","progress":0.38525564803804996,"total":29,"current":18}
+{"_e":"metro:bundling:progress","_t":1794184946283,"id":"1","progress":0.38525564803804996,"total":50,"current":23}
+{"_e":"metro:bundling:progress","_t":1794184946384,"id":"1","progress":0.38525564803804996,"total":144,"current":43}
+{"_e":"metro:bundling:progress","_t":1794184946485,"id":"1","progress":0.38525564803804996,"total":159,"current":46}
+{"_e":"metro:bundling:progress","_t":1794184946588,"id":"1","progress":0.38525564803804996,"total":159,"current":47}
+{"_e":"metro:bundling:progress","_t":1794184946690,"id":"1","progress":0.38525564803804996,"total":190,"current":63}
+{"_e":"metro:bundling:progress","_t":1794184946789,"id":"1","progress":0.38525564803804996,"total":215,"current":88}
+{"_e":"metro:bundling:progress","_t":1794184946890,"id":"1","progress":0.38525564803804996,"total":233,"current":110}
+{"_e":"metro:bundling:progress","_t":1794184946990,"id":"1","progress":0.38525564803804996,"total":273,"current":148}
+{"_e":"metro:bundling:progress","_t":1794184947092,"id":"1","progress":0.38525564803804996,"total":301,"current":177}
+{"_e":"metro:bundling:progress","_t":1794184947193,"id":"1","progress":0.38525564803804996,"total":351,"current":204}
+{"_e":"metro:bundling:progress","_t":1794184947293,"id":"1","progress":0.4040360457220461,"total":376,"current":239}
+{"_e":"metro:bundling:progress","_t":1794184947395,"id":"1","progress":0.4040360457220461,"total":433,"current":263}
+{"_e":"metro:bundling:progress","_t":1794184947495,"id":"1","progress":0.4040360457220461,"total":476,"current":293}
+{"_e":"metro:bundling:progress","_t":1794184947594,"id":"1","progress":0.4244328987354181,"total":505,"current":329}
+{"_e":"metro:bundling:progress","_t":1794184947706,"id":"1","progress":0.42860100408881535,"total":556,"current":364}
+{"_e":"metro:bundling:progress","_t":1794184947813,"id":"1","progress":0.469032062090855,"total":568,"current":389}
+{"_e":"metro:bundling:progress","_t":1794184947913,"id":"1","progress":0.5656878655371107,"total":589,"current":443}
+{"_e":"metro:bundling:progress","_t":1794184948014,"id":"1","progress":0.6290130796670631,"total":609,"current":483}
+{"_e":"metro:bundling:progress","_t":1794184948115,"id":"1","progress":0.7442197927242074,"total":619,"current":534}
+{"_e":"metro:bundling:progress","_t":1794184948214,"id":"1","progress":0.7944234404536862,"total":644,"current":574}
+{"_e":"metro:bundling:progress","_t":1794184948317,"id":"1","progress":0.8552772909717904,"total":665,"current":615}
+{"_e":"metro:bundling:progress","_t":1794184948418,"id":"1","progress":0.8734138795529826,"total":703,"current":657}
+{"_e":"metro:bundling:progress","_t":1794184948518,"id":"1","progress":0.8800106512284235,"total":743,"current":697}
+{"_e":"metro:bundling:progress","_t":1794184948621,"id":"1","progress":0.9160157670187922,"total":769,"current":736}
+{"_e":"metro:bundling:progress","_t":1794184948723,"id":"1","progress":0.9160157670187922,"total":826,"current":772}
+{"_e":"metro:bundling:progress","_t":1794184948823,"id":"1","progress":0.9740729952480057,"total":843,"current":832}
+{"_e":"metro:bundling:progress","_t":1794184948923,"id":"1","progress":0.9930515554933489,"total":862,"current":859}
+{"_e":"metro:bundling:progress","_t":1794184949023,"id":"1","progress":0.9976811602004727,"total":862,"current":861}
+{"_e":"metro:bundling:progress","_t":1794184949334,"id":"1","progress":0.999,"total":862,"current":862}
+{"_e":"metro:bundling:progress","_t":1794184949441,"id":"1","progress":0.999,"total":864,"current":864}
+{"_e":"metro:bundling:done","_t":1794184949596,"id":"1","total":864,"ms":6308.0321}
+{"_e":"metro:client_log","_t":1794184949782,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1794184949783,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1794184968066,"id":"7","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1794184968066,"id":"7","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1794184968103,"id":"7","total":1,"ms":36.9941}
+{"_e":"metro:client_log","_t":1794184968275,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1794184968275,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"root:init","_t":1794185371200,"format":"v0-jsonl","version":"57.0.31"}
+{"_e":"env:mode","_t":1794185371201,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1794185371203,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1794185371557,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1794185371919,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1794185372160,"plugins":[]}
+{"_e":"metro:instantiate","_t":1794185374387,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1794185394131,"id":"1","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1794185394132,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794185394134,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794185394234,"id":"1","progress":0.11778299079163893,"total":169,"current":58}
+{"_e":"metro:bundling:progress","_t":1794185394334,"id":"1","progress":0.2794386060379327,"total":297,"current":157}
+{"_e":"metro:bundling:progress","_t":1794185394435,"id":"1","progress":0.36952858780906644,"total":431,"current":262}
+{"_e":"metro:bundling:progress","_t":1794185394536,"id":"1","progress":0.5341194361651803,"total":587,"current":429}
+{"_e":"metro:bundling:progress","_t":1794185394635,"id":"1","progress":0.7676089119303402,"total":662,"current":580}
+{"_e":"metro:bundling:progress","_t":1794185394735,"id":"1","progress":0.8625653457490257,"total":828,"current":769}
+{"_e":"metro:bundling:progress","_t":1794185394836,"id":"1","progress":0.9953596350298993,"total":861,"current":859}
+{"_e":"metro:bundling:progress","_t":1794185395245,"id":"1","progress":0.9976784685716444,"total":861,"current":860}
+{"_e":"metro:bundling:done","_t":1794185395364,"id":"1","total":861,"ms":1232.5577}
+{"_e":"metro:client_log","_t":1794185395534,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1794185395535,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"root:init","_t":1794186192857,"format":"v0-jsonl","version":"57.0.31"}
+{"_e":"env:mode","_t":1794186192858,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1794186192861,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1794186193206,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1794186193571,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1794186193789,"plugins":[]}
+{"_e":"metro:instantiate","_t":1794186195902,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1794186212424,"id":"1","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1794186212425,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794186212428,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794186212527,"id":"1","progress":0.1190451762935604,"total":171,"current":59}
+{"_e":"metro:bundling:progress","_t":1794186212629,"id":"1","progress":0.2792362501538014,"total":299,"current":158}
+{"_e":"metro:bundling:progress","_t":1794186212729,"id":"1","progress":0.3671421381167594,"total":439,"current":266}
+{"_e":"metro:bundling:progress","_t":1794186212830,"id":"1","progress":0.5341194361651803,"total":587,"current":429}
+{"_e":"metro:bundling:progress","_t":1794186212930,"id":"1","progress":0.7662900379708244,"total":658,"current":576}
+{"_e":"metro:bundling:progress","_t":1794186213030,"id":"1","progress":0.9286389532729067,"total":798,"current":769}
+{"_e":"metro:bundling:progress","_t":1794186213136,"id":"1","progress":0.9976784685716444,"total":861,"current":860}
+{"_e":"metro:bundling:progress","_t":1794186213599,"id":"1","progress":0.999,"total":861,"current":861}
+{"_e":"metro:bundling:progress","_t":1794186213712,"id":"1","progress":0.999,"total":864,"current":863}
+{"_e":"metro:bundling:progress","_t":1794186214394,"id":"1","progress":0.999,"total":864,"current":864}
+{"_e":"metro:bundling:done","_t":1794186214452,"id":"1","total":864,"ms":2027.5077}
+{"_e":"metro:client_log","_t":1794186214620,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1794186214621,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"root:init","_t":1794187100894,"format":"v0-jsonl","version":"57.0.31"}
+{"_e":"env:mode","_t":1794187100895,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1794187100897,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1794187101217,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1794187101568,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1794187101779,"plugins":[]}
+{"_e":"metro:instantiate","_t":1794187103940,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1794187141956,"id":"1","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1794187141957,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794187141959,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794187142059,"id":"1","progress":0.08888545966590795,"total":161,"current":48}
+{"_e":"metro:bundling:progress","_t":1794187142159,"id":"1","progress":0.27172928927116347,"total":282,"current":147}
+{"_e":"metro:bundling:progress","_t":1794187142259,"id":"1","progress":0.3723547999849269,"total":431,"current":263}
+{"_e":"metro:bundling:progress","_t":1794187142359,"id":"1","progress":0.5307447951724708,"total":582,"current":424}
+{"_e":"metro:bundling:progress","_t":1794187142459,"id":"1","progress":0.7247631152940945,"total":639,"current":544}
+{"_e":"metro:bundling:progress","_t":1794187142559,"id":"1","progress":0.9284125434027777,"total":768,"current":740}
+{"_e":"metro:bundling:progress","_t":1794187142661,"id":"1","progress":0.9976784685716444,"total":861,"current":860}
+{"_e":"metro:bundling:progress","_t":1794187143124,"id":"1","progress":0.999,"total":861,"current":861}
+{"_e":"metro:bundling:done","_t":1794187143230,"id":"1","total":861,"ms":1273.464}
+{"_e":"metro:client_log","_t":1794187143406,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1794187143406,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"root:init","_t":1794187397743,"format":"v0-jsonl","version":"57.0.31"}
+{"_e":"env:mode","_t":1794187397744,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1794187397746,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1794187398080,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1794187398445,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1794187398641,"plugins":[]}
+{"_e":"metro:instantiate","_t":1794187400763,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1794187473567,"id":"1","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1794187473568,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794187473570,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794187473670,"id":"1","progress":0.09182736455463729,"total":165,"current":50}
+{"_e":"metro:bundling:progress","_t":1794187473770,"id":"1","progress":0.23424222084320107,"total":281,"current":136}
+{"_e":"metro:bundling:progress","_t":1794187473870,"id":"1","progress":0.3547889710322509,"total":413,"current":246}
+{"_e":"metro:bundling:progress","_t":1794187473971,"id":"1","progress":0.5474915804586135,"total":546,"current":404}
+{"_e":"metro:bundling:progress","_t":1794187474071,"id":"1","progress":0.7381471930172584,"total":639,"current":549}
+{"_e":"metro:bundling:progress","_t":1794187474171,"id":"1","progress":0.9079540752160331,"total":785,"current":748}
+{"_e":"metro:bundling:progress","_t":1794187474278,"id":"1","progress":0.9976784685716444,"total":861,"current":860}
+{"_e":"metro:bundling:progress","_t":1794187474770,"id":"1","progress":0.999,"total":861,"current":861}
+{"_e":"metro:bundling:done","_t":1794187474855,"id":"1","total":861,"ms":1287.3041}
+{"_e":"metro:client_log","_t":1794187475011,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1794187475011,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"root:init","_t":1794188001719,"format":"v0-jsonl","version":"57.0.31"}
+{"_e":"env:mode","_t":1794188001721,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1794188001723,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1794188002067,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1794188002489,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1794188002750,"plugins":[]}
+{"_e":"metro:instantiate","_t":1794188004973,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1794188032831,"id":"1","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1794188032832,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794188032835,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794188032935,"id":"1","progress":0.06907462195923735,"total":156,"current":41}
+{"_e":"metro:bundling:progress","_t":1794188033035,"id":"1","progress":0.1916126735493058,"total":265,"current":116}
+{"_e":"metro:bundling:progress","_t":1794188033135,"id":"1","progress":0.3981432255504861,"total":355,"current":224}
+{"_e":"metro:bundling:progress","_t":1794188033235,"id":"1","progress":0.5051342464144684,"total":522,"current":371}
+{"_e":"metro:bundling:progress","_t":1794188033353,"id":"1","progress":0.6345458315651403,"total":644,"current":513}
+{"_e":"metro:bundling:progress","_t":1794188033453,"id":"1","progress":0.92340087890625,"total":768,"current":738}
+{"_e":"metro:bundling:progress","_t":1794188033566,"id":"1","progress":0.9976784685716444,"total":861,"current":860}
+{"_e":"metro:bundling:progress","_t":1794188034037,"id":"1","progress":0.999,"total":861,"current":861}
+{"_e":"metro:bundling:done","_t":1794188034161,"id":"1","total":861,"ms":1329.9584}
+{"_e":"metro:client_log","_t":1794188034334,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1794188034335,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"root:init","_t":1794188650847,"format":"v0-jsonl","version":"57.0.31"}
+{"_e":"env:mode","_t":1794188650848,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1794188650850,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1794188651232,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1794188651667,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1794188651890,"plugins":[]}
+{"_e":"metro:instantiate","_t":1794188654077,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1794188676904,"id":"1","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1794188676904,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794188676908,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794188677008,"id":"1","progress":0.06649262291839722,"total":159,"current":41}
+{"_e":"metro:bundling:progress","_t":1794188677108,"id":"1","progress":0.2249270112456747,"total":272,"current":129}
+{"_e":"metro:bundling:progress","_t":1794188677209,"id":"1","progress":0.3717338083834251,"total":433,"current":264}
+{"_e":"metro:bundling:progress","_t":1794188677309,"id":"1","progress":0.5041986159336419,"total":576,"current":409}
+{"_e":"metro:bundling:progress","_t":1794188677409,"id":"1","progress":0.766951331496786,"total":660,"current":578}
+{"_e":"metro:bundling:progress","_t":1794188677509,"id":"1","progress":0.8803860975000443,"total":713,"current":669}
+{"_e":"metro:bundling:progress","_t":1794188677609,"id":"1","progress":0.9813306322489139,"total":853,"current":845}
+{"_e":"metro:bundling:progress","_t":1794188677715,"id":"1","progress":0.9953703765865657,"total":863,"current":861}
+{"_e":"metro:bundling:progress","_t":1794188678169,"id":"1","progress":0.9976838455950772,"total":863,"current":862}
+{"_e":"metro:bundling:done","_t":1794188678259,"id":"1","total":863,"ms":1355.5781}
+{"_e":"metro:client_log","_t":1794188678443,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1794188678444,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"root:init","_t":1794246837895,"format":"v0-jsonl","version":"57.0.31"}
+{"_e":"env:mode","_t":1794246837897,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1794246837901,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1794246839189,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1794246840825,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1794246842739,"plugins":[]}
+{"_e":"metro:instantiate","_t":1794246845841,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1794246847958,"id":"1","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1794246847958,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794246847961,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794246848068,"id":"1","progress":0.08393746178705562,"total":214,"current":62}
+{"_e":"metro:bundling:progress","_t":1794246848177,"id":"1","progress":0.3241103813351632,"total":404,"current":230}
+{"_e":"metro:bundling:progress","_t":1794246848279,"id":"1","progress":0.48393194706994325,"total":575,"current":400}
+{"_e":"metro:bundling:progress","_t":1794246848386,"id":"1","progress":0.8712873869463682,"total":706,"current":659}
+{"_e":"metro:bundling:done","_t":1794246848519,"id":"1","total":706,"ms":560.4263}
+{"_e":"metro:client_log","_t":1794246848745,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1794246848745,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"root:init","_t":1794247054495,"format":"v0-jsonl","version":"57.0.31"}
+{"_e":"env:mode","_t":1794247054496,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1794247054498,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1794247054835,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1794247055244,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1794247055467,"plugins":[]}
+{"_e":"metro:instantiate","_t":1794247057629,"atlas":false,"workers":10,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1794247060833,"id":"1","platform":"web","environment":null,"entry":"node_modules\\expo-router\\entry.js"}
+{"_e":"metro:bundling:progress","_t":1794247060834,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794247060836,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1794247060942,"id":"1","progress":0.1484144047299113,"total":244,"current":94}
+{"_e":"metro:bundling:progress","_t":1794247061041,"id":"1","progress":0.473521207729273,"total":497,"current":342}
+{"_e":"metro:bundling:progress","_t":1794247061141,"id":"1","progress":0.854503755588613,"total":701,"current":648}
+{"_e":"metro:bundling:done","_t":1794247061243,"id":"1","total":701,"ms":409.5309}
+{"_e":"metro:client_log","_t":1794247061424,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1794247061424,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}

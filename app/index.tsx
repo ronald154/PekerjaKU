@@ -1,21 +1,36 @@
-import { useState, useEffect } from 'react';
-import { Text, View, ScrollView, StyleSheet, TextInput, TouchableOpacity } from 'react-native';
+import { useState, useEffect, useCallback } from 'react';
+import { ActivityIndicator, Text, View, ScrollView, StyleSheet, TextInput, TouchableOpacity } from 'react-native';
 import { useRouter } from 'expo-router';
-import { getJobs } from '../services/jobService';
+import { getApiDemoJobs, getJobs } from '../services/jobService';
+import { Job } from '../types/job';
 import JobCard from '../components/JobCard';
 
 export default function Index() {
   const router = useRouter();
-
-  // 1. Modul 2: useState untuk data dan pencarian
-  const [jobsList, setJobsList] = useState<any[]>([]);
+  const [jobsList, setJobsList] = useState<Job[]>(getJobs());
+  const [apiDemoJobs, setApiDemoJobs] = useState<Job[]>([]);
   const [searchQuery, setSearchQuery] = useState('');
+  const [apiLoading, setApiLoading] = useState(true);
+  const [apiError, setApiError] = useState<string | null>(null);
 
-  // 2. Modul 2: useEffect untuk memuat data awal
-  useEffect(() => {
-    const data = getJobs();
-    setJobsList(data);
+  const loadApiDemoJobs = useCallback(() => {
+    setApiLoading(true);
+    setApiError(null);
+    getApiDemoJobs()
+      .then(setApiDemoJobs)
+      .catch((loadError: unknown) => {
+        setApiError(
+          loadError instanceof Error
+            ? loadError.message
+            : 'Terjadi kesalahan saat memuat data demo.',
+        );
+      })
+      .finally(() => setApiLoading(false));
   }, []);
+
+  useEffect(() => {
+    loadApiDemoJobs();
+  }, [loadApiDemoJobs]);
 
   // Filter pencarian real-time
   const filteredJobs = jobsList.filter((job) => {
@@ -61,11 +76,11 @@ export default function Index() {
                 pathname: '/detail',
                 params: {
                   id: job.id,
-                  title: job.title || job.nama || 'Pekerjaan',
-                  category: job.category || job.kategori || 'PEKERJAAN',
-                  description: job.description || job.deskripsi || 'Membuat dan menyelesaikan pekerjaan sesuai kebutuhan spesifikasi klien.',
-                  location: job.location || job.lokasi || 'Online',
-                  price: job.price || job.salary || job.harga || 'Rp 100.000',
+                  title: job.title,
+                  category: job.category,
+                  description: job.description,
+                  location: job.location,
+                  price: job.salary || (job.price != null ? `Rp ${job.price.toLocaleString('id-ID')}` : 'Gaji tidak dicantumkan'),
                 },
               })
             }
@@ -84,8 +99,48 @@ export default function Index() {
         </View>
       )}
 
+      <Text style={styles.sectionTitle}>Demo External API</Text>
+      <Text style={styles.demoNotice}>
+        Lowongan kerja dari API eksternal. Sebagian besar berlokasi di luar Indonesia.
+      </Text>
+      {apiLoading ? (
+        <View style={styles.statusContainer}>
+          <ActivityIndicator size="small" color="#007AFF" />
+          <Text style={styles.statusText}>Memuat data demo...</Text>
+        </View>
+      ) : apiError ? (
+        <View style={styles.emptyContainer}>
+          <Text style={styles.emptyText}>{apiError}</Text>
+          <TouchableOpacity style={styles.retryButton} onPress={loadApiDemoJobs}>
+            <Text style={styles.retryButtonText}>Coba Lagi</Text>
+          </TouchableOpacity>
+        </View>
+      ) : (
+        apiDemoJobs.map((job) => (
+          <TouchableOpacity
+            key={`api-${job.id}`}
+            activeOpacity={0.8}
+            onPress={() =>
+              router.push({
+                pathname: '/detail',
+                params: {
+                  id: job.id,
+                  title: job.title,
+                  category: job.category,
+                  description: job.description,
+                  location: job.location,
+                  price: job.salary || (job.price != null ? `Rp ${job.price.toLocaleString('id-ID')}` : 'Gaji tidak dicantumkan'),
+                },
+              })
+            }
+          >
+            <JobCard job={job} />
+          </TouchableOpacity>
+        ))
+      )}
+
       {/* Footer */}
-      <Text style={styles.footerText}>© 2026 PekerjaKu</Text>
+      <Text style={styles.footerText}>© 2026 PekerjaKU</Text>
     </ScrollView>
   );
 }
@@ -155,6 +210,36 @@ const styles = StyleSheet.create({
     fontSize: 13,
     color: '#777777',
     textAlign: 'center',
+  },
+
+  statusContainer: {
+    alignItems: 'center',
+    padding: 24,
+  },
+
+  statusText: {
+    color: '#666666',
+    marginTop: 10,
+  },
+
+  demoNotice: {
+    color: '#777777',
+    fontSize: 12,
+    marginTop: -8,
+    marginBottom: 12,
+  },
+
+  retryButton: {
+    backgroundColor: '#007AFF',
+    borderRadius: 8,
+    paddingHorizontal: 18,
+    paddingVertical: 10,
+    marginTop: 16,
+  },
+
+  retryButtonText: {
+    color: '#FFFFFF',
+    fontWeight: '700',
   },
 
   footerText: {

@@ -35,23 +35,28 @@ export default function JobCard({ job }: JobCardProps) {
         </View>
 
         <Text style={styles.price}>
-          Rp {job.price.toLocaleString('id-ID')}
+          {job.salary ||
+            (job.price != null
+              ? `Rp ${job.price.toLocaleString('id-ID')}`
+              : 'Gaji tidak dicantumkan')}
         </Text>
       </View>
     </View>
   );
 }
 
-// Menentukan warna badge berdasarkan kategori
 const getCategoryColor = (category: string): string => {
   switch (category.toLowerCase()) {
     case 'kebersihan':
+    case 'layanan':
       return '#4CAF50';
     case 'kurir':
+    case 'administrasi':
       return '#FF9800';
     case 'desain':
       return '#9C27B0';
     case 'tenaga':
+    case 'teknologi':
       return '#2196F3';
     default:
       return '#9E9E9E';
@@ -134,7 +139,6 @@ const styles = StyleSheet.create({
   price: {
     fontSize: 16,
     fontWeight: '800',
-    color: '#007AFF',
+    color: '#0066FF',
   },
 });
-
