@@ -4,6 +4,7 @@ import {
   ActivityIndicator,
   Alert,
   Image,
+  Platform,
   ScrollView,
   StyleSheet,
   Text,
@@ -17,11 +18,15 @@ import type { CameraCapturedPicture } from 'expo-camera';
 import * as Location from 'expo-location';
 import { Accelerometer } from 'expo-sensors';
 
+const MAX_DOCUMENT_SIZE_BYTES = 1024 * 1024;
+
 function getErrorMessage(error: unknown): string {
   return error instanceof Error ? error.message : 'Terjadi kesalahan. Silakan coba kembali.';
 }
 
 export default function DeviceAccess() {
+  const isSensorSupported = Platform.OS === 'android' || Platform.OS === 'ios';
+
   // State
   const [location, setLocation] = useState<Location.LocationObject | null>(null);
   const [selectedDocument, setSelectedDocument] =
@@ -79,12 +84,38 @@ export default function DeviceAccess() {
     setIsLoadingDocument(true);
     try {
       const result = await DocumentPicker.getDocumentAsync({
+        type: 'application/pdf',
         copyToCacheDirectory: true,
       });
       if (result.canceled) return;
 
       const asset = result.assets[0];
-      if (!asset) return;
+      if (!asset) {
+        setSelectedDocument(null);
+        setErrorMessage('Dokumen tidak dapat dibaca. Pilih file PDF lain.');
+        return;
+      }
+
+      const mimeType = asset.mimeType?.toLowerCase();
+      const isPdf = mimeType
+        ? mimeType === 'application/pdf'
+        : asset.name.toLowerCase().endsWith('.pdf');
+      if (!isPdf) {
+        setSelectedDocument(null);
+        setErrorMessage('Hanya file PDF yang dapat dipilih.');
+        return;
+      }
+
+      if (asset.size == null) {
+        setSelectedDocument(null);
+        setErrorMessage('Ukuran file tidak dapat diverifikasi. Pilih file PDF lain.');
+        return;
+      }
+      if (asset.size > MAX_DOCUMENT_SIZE_BYTES) {
+        setSelectedDocument(null);
+        setErrorMessage('Ukuran file PDF maksimal 1 MB (1.048.576 bytes).');
+        return;
+      }
 
       setSelectedDocument(asset);
       await triggerSuccessFeedback();
@@ -133,17 +164,24 @@ export default function DeviceAccess() {
 
   const handleToggleSensor = () => {
     triggerLightImpact();
+    if (!isSensorSupported) return;
     setIsSensorActive((active) => !active);
   };
 
   // Sensor lifecycle: remove the listener whenever monitoring stops or this screen unmounts.
   useEffect(() => {
-    if (!isSensorActive) return undefined;
+    if (!isSensorActive || !isSensorSupported) return undefined;
 
-    Accelerometer.setUpdateInterval(500);
-    const subscription = Accelerometer.addListener(setSensorReading);
-    return () => subscription.remove();
-  }, [isSensorActive]);
+    try {
+      Accelerometer.setUpdateInterval(500);
+      const subscription = Accelerometer.addListener(setSensorReading);
+      return () => subscription.remove();
+    } catch (error: unknown) {
+      setIsSensorActive(false);
+      setErrorMessage(`Sensor gerak gagal diaktifkan: ${getErrorMessage(error)}`);
+      return undefined;
+    }
+  }, [isSensorActive, isSensorSupported]);
 
   const accelerationMagnitude = sensorReading
     ? Math.sqrt(
@@ -273,7 +311,7 @@ export default function DeviceAccess() {
       <View style={styles.card}>
         <Text style={styles.sectionTitle}>Dokumen Pendukung</Text>
         <Text style={styles.bodyText}>
-          Pilih CV, sertifikat, atau berkas lain dari perangkat.
+          Pilih dokumen PDF dengan ukuran maksimal 1 MB.
         </Text>
         <TouchableOpacity
           style={styles.primaryButton}
@@ -284,7 +322,7 @@ export default function DeviceAccess() {
           {isLoadingDocument ? (
             <ActivityIndicator color="#FFFFFF" />
           ) : (
-            <Text style={styles.primaryButtonText}>Pilih Dokumen</Text>
+            <Text style={styles.primaryButtonText}>Pilih PDF (maks. 1 MB)</Text>
           )}
         </TouchableOpacity>
         {selectedDocument && (
@@ -321,7 +359,9 @@ export default function DeviceAccess() {
       <View style={styles.card}>
         <Text style={styles.sectionTitle}>Sensor Gerak</Text>
         <Text style={styles.bodyText}>
-          Monitor akselerometer perangkat secara real-time (interval 500 ms).
+          {isSensorSupported
+            ? 'Monitor akselerometer perangkat secara real-time (interval 500 ms).'
+            : 'Sensor gerak hanya tersedia di aplikasi Android atau iOS, bukan di web.'}
         </Text>
         <View style={styles.sensorValues}>
           {(['x', 'y', 'z'] as const).map((axis) => (
@@ -335,8 +375,12 @@ export default function DeviceAccess() {
         </View>
         <Text style={styles.movementStatus}>{movementStatus}</Text>
         <TouchableOpacity
-          style={isSensorActive ? styles.secondaryButton : styles.primaryButton}
+          style={[
+            isSensorActive ? styles.secondaryButton : styles.primaryButton,
+            !isSensorSupported && styles.disabledSensorButton,
+          ]}
           onPress={handleToggleSensor}
+          disabled={!isSensorSupported}
           accessibilityRole="button"
         >
           <Text
@@ -344,7 +388,11 @@ export default function DeviceAccess() {
               isSensorActive ? styles.secondaryButtonText : styles.primaryButtonText
             }
           >
-            {isSensorActive ? 'Hentikan Sensor' : 'Mulai Sensor'}
+            {!isSensorSupported
+              ? 'Gunakan Android/iOS'
+              : isSensorActive
+                ? 'Hentikan Sensor'
+                : 'Mulai Sensor'}
           </Text>
         </TouchableOpacity>
       </View>
@@ -502,6 +550,9 @@ const styles = StyleSheet.create({
     fontSize: 13,
     fontWeight: '600',
     marginBottom: 12,
+  },
+  disabledSensorButton: {
+    opacity: 0.55,
   },
   errorText: {
     backgroundColor: '#FEF2F2',
