@@ -34,6 +34,7 @@ function parseExternalJobs(payload: unknown): Promise<ExternalJob[]> {
     !("data" in payload) ||
     !Array.isArray(payload.data)
   ) {
+    // // // then in this line promise.reject nyebabib proses masuk ke penanganan error .catch() di app/index.tsx 
     return Promise.reject(new Error("Format data lowongan dari API tidak valid."));
   }
 
@@ -52,11 +53,14 @@ function parseExternalJobs(payload: unknown): Promise<ExternalJob[]> {
   if (externalJobs.length === 0) {
     return Promise.reject(new Error("API tidak mengirimkan lowongan yang valid."));
   }
-
+// // // nih beliau satu ni bukan sembarang beliau, dia ni terusin data valid sebagai hasil yang berhasil supaya bisa di proses lebih lanjut
   return Promise.resolve(externalJobs);
 }
 
 // di function ini, mereka pake fetch() supaya minta data API baru habis tu di response lah sama json nya di baris 66
+// // lanjyut, disini juga penggunaan dari point penilaian 2, yaitu penggunaan custom dan pre-built async function
+// // custom async function dibuat di getApiDemoJobs() ambil dari API, periksa respons, petakan supaya jadi object job.
+// // didalam sini juga dia pake response/json buat baca body respons ada di baris 72
 export async function getApiDemoJobs(): Promise<Job[]> {
   const response = await fetch(JOBS_API_URL);
   if (!response.ok) {
@@ -66,6 +70,9 @@ export async function getApiDemoJobs(): Promise<Job[]> {
   // gw response json, gw pamit.
   // pas habis dapat respone API nya diperiksa di parseExternalJobs() baris 30, kalau selesai diperiksa itu ada daftar data terus ada gak slug, title, description.
   // klo dah sesuai baru deh masuk ke pemetaannya di services/jobService.ts baris 72-83.
+  // // disni bodynya response body nya
+  // // 2 panggilan ini const response = await fetch(JOBS_API_URL); const payload: unknown = await response.json();
+  // // bersifat asynchronous, dan ngehasilin promise. await buat fungsinya terus nunggu hasil baru lanjut, klo respons http gagal fungsi lempar error penanganan ke catch() di halaman utama index.tsx baris 22
   const payload: unknown = await response.json();
   const externalJobs = await parseExternalJobs(payload);
 

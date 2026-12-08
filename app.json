@@ -4,7 +4,21 @@
     "slug": "pekerjaku",
     "scheme": "pekerjaku",
     "plugins": [
-      "expo-router"
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Izinkan PekerjaKU menggunakan lokasi untuk menemukan lowongan di sekitar Anda."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Izinkan PekerjaKU mengakses kamera untuk mengambil foto.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ]
     ]
   }
 }
