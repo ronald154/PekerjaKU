@@ -280,6 +280,20 @@ export default function Index() {
         </Text>
       </TouchableOpacity>
 
+      <TouchableOpacity
+        style={[styles.deviceAccessButton, styles.notificationButton]}
+        onPress={() => {
+          void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+          router.push('/notifications');
+        }}
+        accessibilityRole="button"
+      >
+        <Text style={styles.deviceAccessButtonTitle}>Pusat Notifikasi</Text>
+        <Text style={styles.deviceAccessButtonDescription}>
+          Notifikasi lokal, pengingat harian, dan push token
+        </Text>
+      </TouchableOpacity>
+
       {/* Input Pencarian */}
       <View style={styles.searchContainer}>
         <TextInput
@@ -601,6 +615,10 @@ const styles = StyleSheet.create({
     color: '#E8F0FF',
     fontSize: 12,
     marginTop: 4,
+  },
+
+  notificationButton: {
+    backgroundColor: '#1A1A1A',
   },
 
   searchContainer: {
